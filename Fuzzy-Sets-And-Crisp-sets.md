@@ -77,5 +77,6 @@ Then, for different values of x we get:
     <td>0</td>
   </tr>
 </table> 
+![Crisp set Vs Fuzzy set](https://github.com/amita-kapoor/Python-Fuzzy/blob/master/Images/figure_1.png)
 
 The code for this is available as [Sunny_day.py](https://github.com/amita-kapoor/Python-Fuzzy/blob/master/Python-Tutorial/Sunny_day.py)
