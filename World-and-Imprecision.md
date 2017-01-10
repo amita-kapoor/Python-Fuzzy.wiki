@@ -3,6 +3,7 @@ The world around us is full of imprecise elements and reasoning. The sun is red,
 For long, the probability was considered sufficiently good enough to represent the concept of uncertainty. But then in 1965 Zadeh presented Fuzzy logic, which changed the way we perceive uncertainty. 
 
 ![Lotfi Zadeh picture](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lotfi_Zadeh_Berkeley_c.jpg/160px-Lotfi_Zadeh_Berkeley_c.jpg)
+
 Fig: Lotfi Zadeh, Professor Emeritus, Berkeley. Image from Wikimedia Commons under CC-BY-SA-4.0
 
 
