@@ -10,6 +10,70 @@ In the set terminology, let A be a crisp set denoting Sunny days, then x is a me
 &#x3BC;<sub>A</sub>(x)=1 if x&#x2264;30%   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0 otherwise
 
-Now if we have A as a Fuzzy set denoting the "degree of Sunny", "Truthfulness of Sunny day", then x degree of truth value is represented by a **membership function**
+Now if we have A as a Fuzzy set denoting the "degree of Sunny", "Truthfulness of Sunny day",and we define x degree of truth value by a **membership function**
 
 &#x3BC;<sub>A</sub>(x)=1 - <sup>x</sup>/<sub>100</sub> 
+
+Then, for different values of x we get:
+ <table style="width:100%">
+  <tr>
+    <th>x</th>
+    <th>Crisp Set A</th>
+    <th>Fuzzy Set A</th>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>1</td>
+    <td>0.9</td>
+  </tr>
+<tr>
+    <td>20</td>
+    <td>1</td>
+    <td>0.8</td>
+  </tr>
+<tr>
+    <td>30</td>
+    <td>1</td>
+    <td>0.7</td>
+  </tr>
+<tr>
+    <td>40</td>
+    <td>0</td>
+    <td>0.6</td>
+  </tr>
+<tr>
+    <td>50</td>
+    <td>0</td>
+    <td>0.5</td>
+</tr>
+<tr>
+    <td>60</td>
+    <td>0</td>
+    <td>0.4</td>
+  </tr>
+  <tr>
+    <td>70</td>
+    <td>0</td>
+    <td>0.3</td>
+  </tr>
+<tr>
+    <td>80</td>
+    <td>0</td>
+    <td>0.2</td>
+  </tr>
+<tr>
+    <td>90</td>
+    <td>0</td>
+    <td>0.1</td>
+  </tr>
+<tr>
+    <td>100</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+</table> 
