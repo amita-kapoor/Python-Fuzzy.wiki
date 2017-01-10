@@ -77,3 +77,5 @@ Then, for different values of x we get:
     <td>0</td>
   </tr>
 </table> 
+
+The code for this is available as [Sunny_day.py](https://github.com/amita-kapoor/Python-Fuzzy/blob/master/Python-Tutorial/Sunny_day.py)
