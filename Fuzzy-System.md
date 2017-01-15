@@ -19,7 +19,11 @@ f(x;a,b,c)= 0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 f(x;a,b,c,d)= 0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#x2200; x &#x2264; a <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; <sup> (x-a)</sup> / <sub> (b-a)</sub>   &nbsp;&nbsp;&nbsp;  &#x2200; a < x &#x2264; b <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#x2200; b < x &#x2264; c <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; <sup> (d-x)</sup> / <sub> (d-c)</sub>   &nbsp;&nbsp;&nbsp;  &#x2200; c < x < d <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; <sup> (d-x)</sup> / <sub>(d-c)</sub>   &nbsp;&nbsp;&nbsp;  &#x2200; c < x < d <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#x2200; x &#x2265; d <br/>
+
+<li> <i> Symmetric Gaussian Membership Function </i>:  Symmetric Gaussian function is defined by two parametrs, s and v. Mathematically it is defined as:</li> </br>
+f(x;s,v) = e <sup> -(x-v)<sup>2</sup>/2c<sup>2</sup></sup>
+
 </ol>
 
