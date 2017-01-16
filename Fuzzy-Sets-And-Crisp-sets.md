@@ -3,7 +3,7 @@ Let us consider a set A, then the proposition that “x is a member of A” can 
 To make it simpler let us consider the case of how we describe the weather, we can without any problem or (vagueness in thought) can say today is 'Sunny' or today is 'Cloudy'. But how can we help a computer make this decision?
 
 In the binary world, one can say that if less than 30% of the sky is covered by clouds (and it is day time, very important condition :smile: ) then it is 'Sunny'. Alright, but what if the sky is only 32 % covered by clouds, does a 2% increase in the cloud make it cloudy? Not necessarily, but in the binary world, it is not possible to accommodate this because if I go on increasing the threshold (30% to 32% and so on) eventually I can end up with even 100% as 'Sunny'.
-To deal with this problem let we can use Fuzzy logic.
+To deal with this problem we can use Fuzzy logic.
 
 In the set terminology, let A be a crisp set denoting Sunny days, then x is a member of A can be represented by a **characteristic function**
  
