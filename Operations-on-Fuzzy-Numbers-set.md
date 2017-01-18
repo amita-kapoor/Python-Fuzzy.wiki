@@ -1,0 +1,3 @@
+Just like crisp sets well defined operations can be performed on fuzzy sets. Here I list, some of the commonly used properties and operations applied on Fuzzy set. One thing to remember is that the expressions used here are not the only possible ones, different researchers have tried to give slightly different definitions too for these operations. The main thing to remember is fuzzy set should reduce to crisp set under conditions when x can have only values 0/1. The properties mentioned here are the most popular (used) definitions.
+
+Equality of two fuzzy sets: 
